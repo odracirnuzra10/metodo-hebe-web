@@ -1,3 +1,7 @@
+## 2026-12-03 — SEO: sedes Concón y Los Ángeles, criolipólisis, guatita post cirugía, celulitis y red
+
+Concón apunta a Viña del Mar (title, H1, meta y FAQ) y hay página nueva `/criolipolisis-concon` (sitemap 65 `<loc>`); Los Ángeles apunta a «clínica estética» y «criolipólisis Los Ángeles». Las fichas de sede y las páginas locales se enlazan entre sí y con la clínica facial equivalente de Protocolo Lumina; el home enlaza fichas de sede y criolipólisis local. `/criolipolisis` suma un H2 y una FAQ sobre placas de origen coreano con antiflacidez coreana (sin marca ni modelo, sin CTA nuevo). Cinco páginas de guatita de delantal suman «Después de tu cirugía» (sin precio ni plazos, con el alta del cirujano). `/celulitis` se enfoca en piernas y glúteos; el dato del estudio interno (71%) y la comparación con maderoterapia van en un bloque `<!-- CLAIM: pendiente aprobación Ricardo -->`. Pie de 66 páginas: «Parte de OACG Group · Estética facial: Protocolo Lumina». `/evaluacion` sin cambios.
+
 ## 2026-11-11 — Home: video de Paloma Ávila en dos columnas
 
 En escritorio el video vertical va a la izquierda y a la derecha dos tarjetas con logo: Método Hebe (cuerpo, a /el-metodo.html) y Protocolo Lumina (rostro, a protocololumina.cl). En celular se apilan. Vimeo sin título ni autor encima del video.
