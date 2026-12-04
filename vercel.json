@@ -23,7 +23,11 @@
     { "source": "/clinica-estetica-corporal-concepcion", "destination": "/clinica-estetica-corporal-los-angeles", "statusCode": 301 },
     { "source": "/clinica-estetica-corporal-concepcion/", "destination": "/clinica-estetica-corporal-los-angeles", "statusCode": 301 },
     { "source": "/formalidad", "destination": "/", "statusCode": 301 },
-    { "source": "/formalidad/", "destination": "/", "statusCode": 301 }
+    { "source": "/formalidad/", "destination": "/", "statusCode": 301 },
+    { "source": "/politica-de-devoluciones", "destination": "/politicas-comerciales", "statusCode": 301 },
+    { "source": "/politica-de-devoluciones/", "destination": "/politicas-comerciales", "statusCode": 301 },
+    { "source": "/politica-de-devolucion", "destination": "/politicas-comerciales", "statusCode": 301 },
+    { "source": "/politica-de-devolucion/", "destination": "/politicas-comerciales", "statusCode": 301 }
   ],
   "headers": [
     {
