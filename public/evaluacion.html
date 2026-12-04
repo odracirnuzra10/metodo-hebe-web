@@ -2337,6 +2337,26 @@
       body #step3 .form-group { margin-bottom: 0.2rem; }
       body #step3 .wa-btn { padding-top: 0.6rem; padding-bottom: 0.6rem; }
     }
+    /* Casilla de Políticas Comerciales antes del botón de pago (2026-12-04) */
+    .pay-fila>.pay-acepta { grid-area: acepta; }
+    .pay-fila {
+      grid-template-areas: "estado" "title" "reserva" "pasos" "acepta" "cta" "seg";
+    }
+    .pay-acepta { max-width: 360px; margin: 0 auto 0.9rem; text-align: left; }
+    .pay-acepta-label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.85rem; line-height: 1.4; color: rgba(255, 255, 255, 0.92); }
+    .pay-acepta-label input { flex: 0 0 auto; width: 22px; height: 22px; margin: 0; accent-color: #14B5A7; cursor: pointer; }
+    .pay-acepta-label a { color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+    .pay-acepta-error { margin: 0.45rem 0 0 2rem; font-size: 0.8rem; font-weight: 600; color: #ffb4a8; }
+    .pay-btn.pay-btn--bloqueado { opacity: 0.5; filter: grayscale(0.4); }
+    @media (min-width: 769px) {
+      .pay-fila {
+        grid-template-rows: 1fr auto auto auto auto auto auto auto 1fr;
+        grid-template-areas: "img ." "img estado" "img title" "img reserva" "img pasos" "img acepta" "img cta" "img seg" "img .";
+      }
+      .pay-acepta { margin-left: 0; }
+    }
   </style>
 <!-- PUENTE-AEO-GRAPH -->
 <script type="application/ld+json" id="puente-aeo-graph">
@@ -2664,8 +2684,13 @@
         <li class="actual" aria-current="step">Pago</li>
         <li>Hora confirmada</li>
       </ol>
-      <a class="pay-btn" id="payLink" href="https://mpago.la/2stfZWb" target="_blank" rel="noopener"
-        onclick="handlePayClick()">
+      <div class="pay-acepta" id="payAcepta">
+        <label class="pay-acepta-label"><input type="checkbox" id="payPoliticas" name="acepta_politicas" required>
+          <span>He leído y acepto las <a href="/politicas-comerciales" target="_blank" rel="noopener">Políticas Comerciales</a>, incluida la exclusión del derecho a retracto</span></label>
+        <p class="pay-acepta-error" id="payAceptaError" role="alert" hidden>Marca la casilla para poder pagar.</p>
+      </div>
+      <a class="pay-btn pay-btn--bloqueado" id="payLink" aria-disabled="true" href="https://mpago.la/2stfZWb" target="_blank" rel="noopener"
+        onclick="return pagoAceptaPoliticas(event)">
         Pagar $27.990 y confirmar
         <img class="pay-btn-logo" src="/img/mercadopago.webp" alt="" width="88" height="88" aria-hidden="true">
       </a>
@@ -3490,6 +3515,31 @@
 
     // Clic en "Confirmar y pagar": marca al lead como calificado y deja que el href
     // navegue solo a MercadoPago (sin preventDefault, para conservar el gesto del usuario).
+    // Políticas Comerciales (Tamara, 2026-12-04): sin la casilla marcada no se abre el pago.
+    // MercadoPago no conoce la casilla: el bloqueo vive aquí y la aceptación viaja en el aviso de pago.
+    function pagoAceptaPoliticas(e) {
+      const casilla = document.getElementById('payPoliticas');
+      if (!casilla || !casilla.checked) {
+        if (e) e.preventDefault();
+        document.getElementById('payAceptaError').hidden = false;
+        if (casilla) casilla.focus();
+        return false;
+      }
+      handlePayClick();
+      return true;
+    }
+    (function () {
+      const casilla = document.getElementById('payPoliticas');
+      const boton = document.getElementById('payLink');
+      if (!casilla || !boton) return;
+      casilla.checked = false;
+      casilla.addEventListener('change', function () {
+        boton.classList.toggle('pay-btn--bloqueado', !casilla.checked);
+        boton.setAttribute('aria-disabled', casilla.checked ? 'false' : 'true');
+        if (casilla.checked) document.getElementById('payAceptaError').hidden = true;
+      });
+    })();
+
     function handlePayClick() {
       if (window.__payClicked) return true;
       window.__payClicked = true;
@@ -3507,6 +3557,8 @@
         monto: 27990,
         moneda: 'CLP',
         metodo_pago: 'mercadopago',
+        acepta_politicas: true,
+        politicas_vigencia: '07-12-2026',
         lead_event_id: lead.event_id || window.__currentEventId || '',
         event_id: payEventId,
         timestamp: Date.now()

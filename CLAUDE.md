@@ -46,6 +46,11 @@ El wizard de `/evaluacion` existe para que la paciente deje sus datos sin hacer 
 
 No reintroduzcas `transform:translateY(100%)` global en `public/css/shell.css` (comentario :172–186).
 
+## Políticas Comerciales (2026-12-04)
+
+`/politicas-comerciales` (texto literal en `docs/politicas-comerciales.md`), el enlace del menú y del pie, el aviso junto a cada precio de plan y su CSS los pone `scripts/politicas_comerciales.py` (idempotente). **Si agregas una página, un precio de plan o cambias la fecha de vigencia, vuelve a correrlo** (`VIGENCIA` y `PRECIOS` están arriba del script). La casilla obligatoria del pago está en `public/evaluacion.html` (`pagoAceptaPoliticas`): Mercado Pago no la conoce, el bloqueo vive en el navegador y la aceptación viaja como `acepta_politicas` en el aviso `pago-evaluacion` a n8n.
+Ojo: los planes de 5 y 6 meses (Zero Celulitis, Zero Flacidez, Trifásico) chocan con el plazo de 4 meses para terminar. No se cambiaron; lo decide Ricardo.
+
 ## Reutilizá, no reescribas
 
 `scripts/schema_dates.py`, `public/js/format-schema-date.js`, `hebeAttr`/`hebeTrack` en `public/evaluacion.html`, galería en `public/resultados/index.html`.
