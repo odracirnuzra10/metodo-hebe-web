@@ -70,7 +70,7 @@ print('fails', fails)
 PY
 
 # Sitemap
-test "$(grep -c '<loc>' public/sitemap.xml)" -eq 64 && echo 'sitemap loc=64 OK'
+test "$(grep -c '<loc>' public/sitemap.xml)" -eq 65 && echo 'sitemap loc=65 OK'
 ```
 
 No implementes H1–H5 desde este archivo. Tomá un ID del roadmap y abrí un PR.
