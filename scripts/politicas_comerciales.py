@@ -20,8 +20,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 # ── Fecha de vigencia: cambiar aquí y volver a correr el script ──────────────
-VIGENCIA = "07-12-2026"
-VIGENCIA_ISO = "2026-12-07"
+VIGENCIA = "01-04-2027"
+VIGENCIA_ISO = "2027-04-01"
 
 SLUG = "politicas-comerciales"
 AVISO = (
