@@ -1,3 +1,7 @@
+## 2026-12-06 — Políticas Comerciales: vigencia 01-04-2027
+
+La fecha «Vigentes desde el …» pasa a 01-04-2027 (`datetime` 2027-04-01). En `/evaluacion`, el aviso de pago envía `politicas_vigencia: '01-04-2027'`. El texto de las políticas no cambia. La constante `VIGENCIA` está en `scripts/politicas_comerciales.py`.
+
 ## 2026-12-04 — Políticas Comerciales (pedido de Tamara, vigentes desde el 07-12-2026)
 
 Página nueva `/politicas-comerciales` con el texto literal de `docs/politicas-comerciales.md` y «Vigentes desde el 07-12-2026» arriba. Enlace en el menú principal y en el pie de todas las páginas; `/politica-de-devoluciones` y `/politica-de-devolucion` redirigen ahí (301). Junto a cada precio de plan ($1.799.990, $1.977.990, $2.677.990) va el aviso destacado de retracto y plazos. En `/evaluacion` el pago de la P3 pide una casilla obligatoria, sin marcar, antes de abrir Mercado Pago (el formulario no cambia de alto: la casilla va en la pantalla de pago). Todo lo genera `scripts/politicas_comerciales.py`; la fecha se cambia en su constante `VIGENCIA`. Sitemap 66 `<loc>`.
