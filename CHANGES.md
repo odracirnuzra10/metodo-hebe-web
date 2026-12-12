@@ -1,3 +1,7 @@
+## 2026-12-12 — Políticas Comerciales: vigencia 01-04-2026
+
+La fecha «Vigentes desde el …» pasa a 01-04-2026 (`datetime` 2026-04-01), a pedido de Ricardo. En `/evaluacion`, el aviso de pago envía `politicas_vigencia: '01-04-2026'`. El texto de las políticas no cambia.
+
 ## 2026-12-06 — Políticas Comerciales: vigencia 01-04-2027
 
 La fecha «Vigentes desde el …» pasa a 01-04-2027 (`datetime` 2027-04-01). En `/evaluacion`, el aviso de pago envía `politicas_vigencia: '01-04-2027'`. El texto de las políticas no cambia. La constante `VIGENCIA` está en `scripts/politicas_comerciales.py`.
