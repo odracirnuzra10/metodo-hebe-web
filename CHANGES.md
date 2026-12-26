@@ -2,6 +2,10 @@
 
 Solo cambia la portada (`public/index.html`): fondo petróleo y jade, relieve del cuerpo en líneas y letra Albert Sans alojada en `/fonts`. Fotos nuevas en `/img/home`. Título, descripción, canonical, JSON-LD, encabezados, enlaces, preguntas y medición quedan idénticos. Salen del texto «Sin rebote» y «Sin compromiso» hasta que Ricardo decida, y las 9 imágenes `tech-*` de los equipos. El aviso de retracto sigue junto a cada precio.
 
+## 2026-12-25 — Copia oculta de la portada nueva, para probarla
+
+Página nueva `/vista-relieve-r7k2` (noindex, sin enlaces, fuera del sitemap y de llms.txt, sin canonical) con el rediseño Relieve del PR 140, más sus archivos en `/img/home/` y `/fonts/`. No carga GTM, GA4 ni el píxel: los eventos solo se anotan en la página. Ningún archivo existente del sitio cambia. Se borra con la publicación del rediseño (este mismo PR la quita).
+
 ## 2026-12-12 — Políticas Comerciales: vigencia 01-04-2026
 
 La fecha «Vigentes desde el …» pasa a 01-04-2026 (`datetime` 2026-04-01), a pedido de Ricardo. En `/evaluacion`, el aviso de pago envía `politicas_vigencia: '01-04-2026'`. El texto de las políticas no cambia.
