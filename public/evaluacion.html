@@ -95,6 +95,9 @@
     gtag('js',new Date());gtag('config','G-NGW7210RXB',{send_page_view:false});
     window.hebeTrack=function(n,p){gtag('event',n,p||{});if(typeof fbq!=='undefined'){var m={'whatsapp_click':'Contact'};if(m[n])fbq('track',m[n],p||{});else fbq('trackCustom',n,p||{});}};
     window.hebeAttr=function(){try{var K='hebe_attr',s=window.sessionStorage,c=s.getItem(K);if(c)return JSON.parse(c);var q=new URLSearchParams(location.search),d={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','msclkid'].forEach(function(p){var v=q.get(p);if(v)d[p]=v});d.landing_page=location.pathname;d.landing_referrer=document.referrer||'';s.setItem(K,JSON.stringify(d));return d}catch(e){return{}}};window.hebeAttr();
+    /* Clic en un anuncio de Google (gclid; gbraid/wbraid en iPhone), guardado 90 días en este navegador
+       para reconocer a quien vuelve otro día a agendar. Sólo el id del clic: nada de la paciente. */
+    window.clicGoogle=window.clicGoogle||function(){try{var K='gads_clic',D=90*864e5,l=window.localStorage,s=window.sessionStorage,q=new URLSearchParams(location.search),A=['gclid','gbraid','wbraid'],n={},hay=0;A.forEach(function(p){var v=q.get(p);if(v&&/^[\w.-]{10,500}$/.test(v)){n[p]=v;hay=1}});if(hay){n.t=Date.now();l.setItem(K,JSON.stringify(n));s.setItem(K,'1')}var c=JSON.parse(l.getItem(K)||'null');if(!c||!(Date.now()-c.t<D)){l.removeItem(K);return{}}c.sesion=s.getItem(K)?'1':'';return c}catch(e){return{}}};window.clicGoogle();
   </script>
   <!-- Meta Pixel 271117138864148 -->
   <script>
@@ -3346,6 +3349,7 @@
       // `fuente` se mantiene constante a propósito para no romper el flujo n8n
       // existente; la atribución real viaja en los campos nuevos de abajo.
       const _attr = (typeof window.hebeAttr === 'function' ? window.hebeAttr() : {}) || {};
+      const _clicG = (typeof window.clicGoogle === 'function' ? window.clicGoogle() : {}) || {};
       const _prevPage = document.referrer || '';
       let _prevPath = '';
       try {
@@ -3384,7 +3388,10 @@
         utm_campaign: _attr.utm_campaign || '',
         utm_content: _attr.utm_content || '',
         utm_term: _attr.utm_term || '',
-        gclid: _attr.gclid || '',
+        gclid: (_clicG.sesion ? _clicG.gclid : (_attr.gclid || _clicG.gclid)) || '',
+        gbraid: _clicG.gbraid || '',
+        wbraid: _clicG.wbraid || '',
+        clic_google_sesion: (_clicG.sesion || _attr.gclid) ? '1' : '',
         attr_fbclid: _attr.fbclid || '',
         msclkid: _attr.msclkid || '',
         // Filtro de salud
