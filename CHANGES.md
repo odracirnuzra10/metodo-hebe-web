@@ -1,6 +1,6 @@
-## 2026-12-25 — Home: rediseño «Relieve» (propuesta, sin publicar)
+## 2026-12-25 — Home: rediseño «Relieve»
 
-Solo cambia la portada (`public/index.html`): fondo petróleo y jade, relieve del cuerpo en líneas y letra Albert Sans alojada en `/fonts`. Fotos nuevas en `/img/home`. Título, descripción, canonical, JSON-LD, encabezados, enlaces, preguntas y medición quedan idénticos. Salen del texto «Sin rebote» y «Sin compromiso» hasta que Ricardo decida, y las 9 imágenes `tech-*` de los equipos. El aviso de retracto sigue junto a cada precio.
+Solo cambia la portada (`public/index.html`): fondo petróleo y jade, relieve del cuerpo en líneas y letra Albert Sans alojada en `/fonts`. Fotos nuevas en `/img/home`. El título pasa a «Método Hebe — Clínica Corporal Metabólica en Chile | Sin cirugía», elegido por Ricardo. Descripción, canonical, JSON-LD, encabezados, enlaces, preguntas y medición quedan idénticos. Salen del texto «Sin rebote» y «Sin compromiso», y las 9 imágenes `tech-*` de los equipos. El aviso de retracto sigue junto a cada precio.
 
 ## 2026-12-25 — Copia oculta de la portada nueva, para probarla
 
