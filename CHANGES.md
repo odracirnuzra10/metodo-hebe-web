@@ -1,3 +1,7 @@
+## 2026-12-26 — Home: franja nueva de equipos
+
+En la franja de equipos de la portada, iZED Pro, Stella y Lift se ven completas, con la misma luz y piso que la máquina de criolipólisis, y Firm queda con su base completa. Archivos nuevos `/img/home/equipos-4*` (nombre nuevo por la caché de un año); salen los `equipos-3*`. Texto, `alt`, medidas, título, JSON-LD y medición quedan iguales.
+
 ## 2026-12-26 — Home: botones de agenda iguales a la barra
 
 Los botones «Agenda evaluación» del menú, del inicio y del cierre pasan a letra blanca en negrita sobre `#0C7F76` (variable `--boton`), igual que la barra fija del celular. Al pasar el mouse se oscurecen a `#0A6B65`. Textos, enlaces, JSON-LD y medición quedan iguales.
