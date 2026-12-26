@@ -1,3 +1,7 @@
+## 2026-12-26 — Home: botones de agenda iguales a la barra
+
+Los botones «Agenda evaluación» del menú, del inicio y del cierre pasan a letra blanca en negrita sobre `#0C7F76` (variable `--boton`), igual que la barra fija del celular. Al pasar el mouse se oscurecen a `#0A6B65`. Textos, enlaces, JSON-LD y medición quedan iguales.
+
 ## 2026-12-26 — Home: barra de agenda del celular con letra blanca en negrita
 
 La barra fija «Agenda tu evaluación · $27.990» pasa de letra oscura a blanca en negrita, sobre un jade más profundo (`#0C7F76`, contraste 4,87:1) porque el blanco sobre el jade claro no se lee (2,56:1). El color sigue por debajo de la barra, para que no asome el texto de la página detrás de la barra de Safari. Archivo nuevo `/fonts/albert-sans-latin-700.woff2`. Textos, enlaces, JSON-LD y medición quedan iguales.
