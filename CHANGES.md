@@ -1,3 +1,7 @@
+## 2026-12-25 — Home: máquina de criolipólisis sin la caja de transporte
+
+En la franja de equipos de la portada, la máquina de criolipólisis va sobre una base gris clara en vez de la caja negra. Archivos nuevos `/img/home/equipos-3*` (nombre nuevo por la caché de un año). Texto, `alt`, medidas, título, JSON-LD y medición quedan iguales.
+
 ## 2026-12-25 — Home: rediseño «Relieve»
 
 Solo cambia la portada (`public/index.html`): fondo petróleo y jade, relieve del cuerpo en líneas y letra Albert Sans alojada en `/fonts`. Fotos nuevas en `/img/home`. El título pasa a «Método Hebe — Clínica Corporal Metabólica en Chile | Sin cirugía», elegido por Ricardo. Descripción, canonical, JSON-LD, encabezados, enlaces, preguntas y medición quedan idénticos. Salen del texto «Sin rebote» y «Sin compromiso», y las 9 imágenes `tech-*` de los equipos. El aviso de retracto sigue junto a cada precio.
