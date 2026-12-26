@@ -510,7 +510,7 @@ h1 br,h2 br{line-height:inherit}
 .cta-final{position:relative;overflow:hidden;border-top:1px solid var(--palido)}
 .cta-final .wrap{position:relative;padding-top:88px;padding-bottom:72px}
 .cta-final .relieve{top:0;left:calc(50% - 80px);width:860px;mix-blend-mode:darken}
-.cta-final .relieve img{width:100%;height:auto}
+.cta-final .relieve img{width:100%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 11%);mask-image:linear-gradient(90deg,transparent,#000 11%)}
 .cta-final h2{position:relative;font-size:clamp(49px,6.7vw,96px);line-height:1;margin-left:-4px}
 .cta-final p{position:relative;max-width:520px;margin:34px 0 28px}
 .cta-final-actions{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
@@ -633,6 +633,7 @@ h1 br,h2 br{line-height:inherit}
   .sede-body,.sede-c:first-child .sede-body{padding:18px var(--m) 0}
   .sede-c h3{font-size:29px}
   .cta-final .wrap{padding-top:0;padding-bottom:52px}
+  .cta-final .relieve img{-webkit-mask-image:none;mask-image:none}
   .cta-final .relieve{position:relative;left:0;width:calc(100% + 2*var(--m));margin:0 calc(-1*var(--m)) 20px}
   .cta-final p{max-width:none;margin:20px 0}
   .footer{padding:52px 0 110px}
@@ -1303,7 +1304,7 @@ setTimeout(function(){gtag('event','view_content',{page:'home',method:'time_30s'
 </script>
 <script>
 /* Solo con ?prueba en la dirección: resume carga, errores y eventos, y los enlaces no salen de la página. */
-if(/[?&]prueba/.test(location.search))(function(){
+if(/[?&]prueba/.test(location.search)||window.__p)(function(){
   var e={lcp:0,el:'',cls:0,err:[],clic:[]},o=document.createElement('pre');
   o.id='prueba';o.style.cssText='position:fixed;left:0;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:pre-wrap';
   try{new PerformanceObserver(function(l){l.getEntries().forEach(function(x){e.lcp=Math.round(x.startTime);e.el=x.element?x.element.tagName+' '+(x.element.currentSrc||x.element.textContent||'').trim().slice(-60):''})}).observe({type:'largest-contentful-paint',buffered:true});
@@ -1316,10 +1317,17 @@ if(/[?&]prueba/.test(location.search))(function(){
     sale=[].slice.call(document.querySelectorAll('main *,section *,footer *')).filter(function(i){var b=i.getBoundingClientRect(),v=getComputedStyle(i);return b.width&&b.right>w.clientWidth+1&&!i.closest('.relieve,picture,video')&&v.position!=='fixed'}).slice(0,5).map(function(i){return i.className||i.tagName}),
     chico=[].slice.call(document.querySelectorAll('a.btn-primary,.faq-q,.mobile-sticky-cta a,.nav-hamburger')).filter(function(i){var b=i.getBoundingClientRect();return b.height&&b.height<44}).map(function(i){return (i.className||i.textContent)+' '+Math.round(i.getBoundingClientRect().height)});
     o.textContent=['PRUEBA pantalla '+innerWidth+'x'+innerHeight,'FCP '+(fc?Math.round(fc.startTime):'-')+' ms, LCP '+e.lcp+' ms ['+e.el+'], CLS '+e.cls.toFixed(4),'HTML '+Math.round((n.transferSize||0)/1024)+' KB, imagenes '+kb(function(r){return /\.(avif|webp|jpe?g|png|svg)/.test(r.name)})+' KB, fuentes '+kb(function(r){return /woff2/.test(r.name)})+' KB, pedidos '+performance.getEntriesByType('resource').length,
-    'terceros '+performance.getEntriesByType('resource').filter(function(r){return r.name.indexOf(location.origin)}).map(function(r){return r.name.slice(0,60)}).join(' | '),
+    'terceros '+performance.getEntriesByType('resource').filter(function(r){return r.name.indexOf('https://www.metodohebe.cl')}).map(function(r){return r.name.slice(0,60)}).join(' | '),
     'fuente '+(document.fonts.check('300 40px "Albert Sans"')?'Albert Sans ok':'NO'),'ancho documento '+w.scrollWidth+' de '+w.clientWidth,'fuera de pantalla: '+(sale.join(', ')||'nada'),'botones bajos: '+(chico.join(', ')||'ninguno'),'imagenes '+im.length+', cargadas '+im.filter(function(i){return i.complete&&i.naturalWidth}).length+', rotas: '+(rota.join(', ')||'ninguna'),'errores: '+(e.err.join(' | ')||'ninguno'),'clics: '+e.clic.join(' || '),'eventos: '+(window.__ev||[]).join(' || ')].join('\n')}
   document.body.appendChild(o);setInterval(p,700);p();
 })();
+
+/* Con ?celu: la misma página dentro de un marco de 390 x 844, para revisarla a ancho de celular. */
+if(/[?&]celu/.test(location.search))fetch(location.pathname).then(function(r){return r.text()}).then(function(t){
+  var f=document.createElement('iframe');f.title='Celular';f.style.cssText='width:390px;height:844px;border:0;display:block;margin:0 auto';
+  document.body.innerHTML='';document.body.style.background='#777';document.body.appendChild(f);
+  f.srcdoc=t.replace('<head>','<head><base href="https://www.metodohebe.cl/"><script>window.__p=1<\/script>');
+});
 </script>
 </body>
 </html>
