@@ -523,8 +523,8 @@ h1 br,h2 br{line-height:inherit}
 .cta-final .relieve{top:0;left:calc(50% - 80px);width:860px;mix-blend-mode:darken}
 .cta-final .relieve img{width:100%;height:auto}
 .cta-final h2{position:relative;font-size:clamp(49px,6.7vw,96px);line-height:1;margin-left:-4px}
-.cta-final p{max-width:520px;margin:34px 0 28px}
-.cta-final-actions{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.cta-final p{position:relative;max-width:520px;margin:34px 0 28px}
+.cta-final-actions{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .cta-final .eval-refund-note{margin:8px 0 0}
 
 /* pie */
@@ -567,6 +567,7 @@ h1 br,h2 br{line-height:inherit}
   .revision{grid-template-columns:1fr;gap:12px}
   .hero .relieve{left:52%}
   .hero-sub{max-width:400px}
+  .cta-final p{max-width:330px}
   .medico-photo img{height:460px;margin-left:-60px}
   .medico{min-height:520px}
   .pal-grid{grid-template-columns:260px 1fr;gap:40px}
@@ -644,7 +645,7 @@ h1 br,h2 br{line-height:inherit}
   .sede-c h3{font-size:29px}
   .cta-final .wrap{padding-top:0;padding-bottom:52px}
   .cta-final .relieve{position:relative;left:0;width:calc(100% + 2*var(--m));margin:0 calc(-1*var(--m)) 20px}
-  .cta-final p{margin:20px 0}
+  .cta-final p{max-width:none;margin:20px 0}
   .footer{padding:52px 0 110px}
   .footer-grid{grid-template-columns:1fr 1fr;gap:28px 20px}
   .footer-brand-block{grid-column:1/3}
