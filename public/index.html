@@ -541,6 +541,7 @@ h1 br,h2 br{line-height:inherit}
 /* botón fijo del celular */
 .mobile-sticky-cta{display:none;position:fixed;bottom:0;left:0;right:0;z-index:200;background:var(--jade);color:var(--tinta);text-align:center;visibility:hidden;transform:translateY(100%);transition:transform .3s,visibility .3s}
 .mobile-sticky-cta.visible{transform:none;visibility:visible}
+.mobile-sticky-cta a::after{content:'';position:absolute;inset:0}
 .mobile-sticky-cta a{display:block;font-size:17px;font-weight:600;padding:14px 16px 0}
 .trust-text{font-size:13px;padding:0 16px 12px}
 
@@ -653,6 +654,7 @@ h1 br,h2 br{line-height:inherit}
   .footer-logo img{height:72px;margin-bottom:18px}
   .footer-grid>div:not(.footer-brand-block) a,.footer-contact a{padding:8px 0}
   .footer-bottom{flex-direction:column;margin-top:28px}
+  .nav-links.open{min-height:calc(100dvh - 76px)}
   .mobile-sticky-cta{display:block}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
