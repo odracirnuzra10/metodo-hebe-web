@@ -16,7 +16,7 @@
   var DIAS = ['DOM', 'LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB'];
   var PIN = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>';
   var ARROW = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
-  var LOGO = '<picture><source type="image/avif" srcset="/img/logo-hebe-stacked.avif"><source type="image/webp" srcset="/img/logo-hebe-stacked.webp"><img src="/img/logo-hebe-stacked.png" alt="Método Hebe" width="44" height="34" decoding="async" loading="lazy"></picture>';
+  var LOGO = '<picture><source type="image/avif" srcset="/img/logo-hebe-jade.avif"><source type="image/webp" srcset="/img/logo-hebe-jade.webp"><img src="/img/logo-hebe-jade.png" alt="Método Hebe" width="44" height="34" decoding="async" loading="lazy"></picture>';
 
   function track(n, p) { try { if (window.hebeTrack) window.hebeTrack(n, p || {}); } catch (e) {} }
 

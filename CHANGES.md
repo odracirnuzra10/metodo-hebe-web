@@ -1,3 +1,7 @@
+## 2026-12-27 — Logo en jade en las páginas internas
+
+El logo del menú y del pie pasa del celeste al jade de la marca (`#14B5A7`) en todas las páginas internas y en la agenda. Archivos nuevos `/img/logo-hebe-jade.*`, con las mismas medidas y `alt`. El logo del JSON-LD no cambia.
+
 ## 2026-12-27 — Home: estrella junto a «5/5 Google»
 
 Ícono de estrella en SVG antes de «5/5 Google · más de 30.000 pacientes», bajo los botones del inicio. Es decorativo (`aria-hidden`): el texto, el JSON-LD y la medición quedan iguales.
