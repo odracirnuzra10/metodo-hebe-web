@@ -545,6 +545,13 @@ body.lightbox-open{overflow:hidden}
 }
 </script>
 <!-- /PUENTE-AEO-GRAPH -->
+<style id="revision-css">
+.revision-pie .wrap{max-width:1080px}
+.revision-pie{padding:0 0 clamp(40px,5vw,64px)}
+.revision-pie .linea{border-top:1px solid #D5E3E0;padding-top:20px}
+.revision-pie .aeo-reviewed,.revision-pie .aeo-refresh{margin:0;padding:0;border:0;border-radius:0;background:none;font-size:13.5px;line-height:1.6;color:#4A5E5B;max-width:78ch}
+.revision-pie .aeo-refresh{margin-top:8px}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZC56NQ5" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -616,14 +623,6 @@ body.lightbox-open{overflow:hidden}
       </div>
     </div>
   </div>
-
-    <aside class="aeo-reviewed" id="revision-clinica">
-      <p><strong>Revisado por</strong> el <a href="/equipo">equipo clínico de Método Hebe</a>. Dirección: Ricardo Alfredo Oyarzún Acuña, fundador. Última revisión: <time datetime="2026-09-03">3 de septiembre de 2026</time>. Las sesiones las ejecutan profesionales altamente capacitados.</p>
-    </aside>
-    <aside class="aeo-refresh" id="actualizacion-septiembre-2026">
-      <p><strong>Actualización septiembre 2026.</strong> En el trimestre junio–agosto 2026 unificamos la Evaluación P3 en las tres sedes: <strong>45 minutos · $27.990</strong> (no reembolsable; si contratas un plan, se descuenta del total). Protocolo vigente: Zero Rollito 12 sesiones, Zero Celulitis y Zero Flacidez 20, Trifásico 24. No publicamos un promedio de cm de este trimestre sin N, rango y método auditados.</p>
-    </aside>
-
 </header>
 
 <!-- ARTICLE BODY -->
@@ -969,6 +968,18 @@ body.lightbox-open{overflow:hidden}
 
   </div>
 </article>
+
+<!-- Revisión clínica -->
+<div class="revision-pie">
+  <div class="wrap"><div class="linea">
+    <aside class="aeo-reviewed" id="revision-clinica">
+      <p><strong>Revisado por</strong> el <a href="/equipo">equipo clínico de Método Hebe</a>. Dirección: Ricardo Alfredo Oyarzún Acuña, fundador. Última revisión: <time datetime="2026-09-03">3 de septiembre de 2026</time>. Las sesiones las ejecutan profesionales altamente capacitados.</p>
+    </aside>
+    <aside class="aeo-refresh" id="actualizacion-septiembre-2026">
+      <p><strong>Actualización septiembre 2026.</strong> En el trimestre junio–agosto 2026 unificamos la Evaluación P3 en las tres sedes: <strong>45 minutos · $27.990</strong> (no reembolsable; si contratas un plan, se descuenta del total). Protocolo vigente: Zero Rollito 12 sesiones, Zero Celulitis y Zero Flacidez 20, Trifásico 24.</p>
+    </aside>
+  </div></div>
+</div>
 
 <!-- CTA BANNER -->
 <section class="cta-banner" data-section="cta_banner">

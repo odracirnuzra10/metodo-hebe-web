@@ -1,3 +1,12 @@
+## 2026-12-27 — Páginas internas: cajas de revisión y barra de agenda del celular
+
+- `/planes` y `/resultados`: «Revisado por» y «Actualización septiembre 2026» estaban fuera del ancho de la página, pegadas al inicio. Pasan al final, después de las preguntas, como texto discreto dentro del contenido. Mismos `id`, enlace a `/equipo`, `<time>` y JSON-LD.
+- 10 páginas (equipo, políticas, comparativas y otras) mostraban la barra «Agenda tu Evaluación P3» suelta bajo el pie, porque les faltaba su estilo. Ahora se ve como en el resto: fija abajo en el celular y oculta en el computador.
+- El texto chico de la barra queda «45 minutos · Respuesta inmediata», igual que en la portada: la evaluación no es reembolsable.
+- Sale de 21 páginas la frase «No publicamos un promedio de cm de este trimestre…», que era una nota interna.
+
+Títulos, descripciones, canonical, encabezados, JSON-LD, enlaces y medición quedan iguales.
+
 ## 2026-12-27 — Home: estrella junto a «5/5 Google»
 
 Ícono de estrella en SVG antes de «5/5 Google · más de 30.000 pacientes», bajo los botones del inicio. Es decorativo (`aria-hidden`): el texto, el JSON-LD y la medición quedan iguales.
