@@ -1,3 +1,7 @@
+## 2026-12-27 — Home: estrella junto a «5/5 Google»
+
+Ícono de estrella en SVG antes de «5/5 Google · más de 30.000 pacientes», bajo los botones del inicio. Es decorativo (`aria-hidden`): el texto, el JSON-LD y la medición quedan iguales.
+
 ## 2026-12-26 — Home: franja nueva de equipos
 
 En la franja de equipos de la portada, iZED Pro, Stella y Lift se ven completas, con la misma luz y piso que la máquina de criolipólisis, y Firm queda con su base completa. Archivos nuevos `/img/home/equipos-4*` (nombre nuevo por la caché de un año); salen los `equipos-3*`. Texto, `alt`, medidas, título, JSON-LD y medición quedan iguales.
