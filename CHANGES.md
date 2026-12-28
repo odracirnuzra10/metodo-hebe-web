@@ -1,3 +1,7 @@
+## 2026-12-28 — Dos apuntes internos que faltaban
+
+En `/criolipolisis`, el pie de la foto de sala decía «ya publicada; no es un caso con centímetros»; en el testimonio de Renata, «sin cifras nuevas». Quedan en palabras para la paciente. Sin cambios en título, descripción, encabezados, enlaces ni JSON-LD.
+
 ## 2026-12-28 — Páginas internas: fuera los apuntes internos, texto para la paciente
 
 39 páginas mostraban apuntes nuestros: «pilar», «satélite», «clúster», «hub», «E-E-A-T», «YMYL», «schema», «H2 de abril», rutas como texto («/planes») y notas pendientes. Se reescriben para quien lee la página.
