@@ -13,6 +13,8 @@
     { n: 2, label: 'Tarde', hora: '15:00 – 18:00' },
     { n: 3, label: 'Final tarde', hora: '18:00 – 20:00' }
   ];
+  // Feriados en que no se atiende («mes-día»). La misma lista está en /evaluacion.
+  var FERIADOS = ['1-1'];
   var DIAS = ['DOM', 'LUN', 'MAR', 'MIÉ', 'JUE', 'VIE', 'SÁB'];
   var PIN = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>';
   var ARROW = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
@@ -24,7 +26,7 @@
   function dias() {
     var out = [], d = new Date(); d.setDate(d.getDate() + 1);
     while (out.length < 5) {
-      if (d.getDay() !== 0) out.push({ dow: DIAS[d.getDay()], num: d.getDate(), label: DIAS[d.getDay()] + ' ' + d.getDate() });
+      if (d.getDay() !== 0 && FERIADOS.indexOf((d.getMonth() + 1) + '-' + d.getDate()) === -1) out.push({ dow: DIAS[d.getDay()], num: d.getDate(), label: DIAS[d.getDay()] + ' ' + d.getDate() });
       d.setDate(d.getDate() + 1);
     }
     return out;
