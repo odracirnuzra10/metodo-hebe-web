@@ -1,3 +1,9 @@
+## 2026-12-28 — /evaluacion: sin el 1 de enero y sin cupos al azar
+
+- El calendario de `/evaluacion` y el de los artículos (`/js/agenda-widget.js`) ya no ofrecen el 1 de enero: pasan al día hábil siguiente y siguen mostrando 5 días. Lista `FERIADOS` en los dos archivos.
+- Salen las etiquetas «Últimos 2/3 cupos» y las franjas «Full» que se sorteaban en cada visita (2026-10-28): no venían de la agenda. Todas las franjas se pueden elegir.
+- Sede, orden de los pasos, precio, pago, eventos y aviso a n8n quedan iguales. El paso no crece.
+
 ## 2026-12-27 — Home: estrella junto a «5/5 Google»
 
 Ícono de estrella en SVG antes de «5/5 Google · más de 30.000 pacientes», bajo los botones del inicio. Es decorativo (`aria-hidden`): el texto, el JSON-LD y la medición quedan iguales.
