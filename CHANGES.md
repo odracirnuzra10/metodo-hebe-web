@@ -1,6 +1,11 @@
 ## 2026-12-27 — Logo en jade en las páginas internas
 
 El logo del menú y del pie pasa del celeste al jade de la marca (`#14B5A7`) en todas las páginas internas y en la agenda. Archivos nuevos `/img/logo-hebe-jade.*`, con las mismas medidas y `alt`. El logo del JSON-LD no cambia.
+## 2026-12-28 — /evaluacion: sin el 1 de enero y sin cupos al azar
+
+- El calendario de `/evaluacion` y el de los artículos (`/js/agenda-widget.js`) ya no ofrecen el 1 de enero: pasan al día hábil siguiente y siguen mostrando 5 días. Lista `FERIADOS` en los dos archivos.
+- Salen las etiquetas «Últimos 2/3 cupos» y las franjas «Full» que se sorteaban en cada visita (2026-10-28): no venían de la agenda. Todas las franjas se pueden elegir.
+- Sede, orden de los pasos, precio, pago, eventos y aviso a n8n quedan iguales. El paso no crece.
 
 ## 2026-12-27 — Home: estrella junto a «5/5 Google»
 
