@@ -1,3 +1,7 @@
+## 2026-12-28 — /resultados: barra de agenda del celular igual a la del resto
+
+En el celular, el segundo botón de la barra fija («Solicitar evaluación») se salía de su cuadro y se cortaba. La barra pasa a ser la misma de las demás páginas: un solo botón y «45 minutos · Respuesta inmediata», sin «Sin compromiso». Mismo destino y mismo evento. Título, descripción, encabezados, JSON-LD y texto de la página quedan iguales.
+
 ## 2026-12-27 — Logo en jade en las páginas internas
 
 El logo del menú y del pie pasa del celeste al jade de la marca (`#14B5A7`) en todas las páginas internas y en la agenda. Archivos nuevos `/img/logo-hebe-jade.*`, con las mismas medidas y `alt`. El logo del JSON-LD no cambia.
