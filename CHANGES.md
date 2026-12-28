@@ -1,3 +1,13 @@
+## 2026-12-28 — Páginas internas: fuera los apuntes internos, texto para la paciente
+
+39 páginas mostraban apuntes nuestros: «pilar», «satélite», «clúster», «hub», «E-E-A-T», «YMYL», «schema», «H2 de abril», rutas como texto («/planes») y notas pendientes. Se reescriben para quien lee la página.
+
+- La caja «Actualización septiembre 2026» mantiene fecha, precio y sesiones; sale «en el trimestre… unificamos» y «se releyó contra el protocolo vigente».
+- Siguen «Revisado por», las fechas de revisión y las fuentes.
+- Sin cambios: `<title>`, descripción, canonical, H1, `id`, destinos de los enlaces, precios y avisos de retracto. 9 subtítulos (H2/H3) dejan de nombrar «pilar», «hub» o «satélite».
+- En 7 preguntas frecuentes la respuesta cambia igual en la página y en el JSON-LD.
+- No se tocan `/evaluacion`, `/financiamiento` ni `llms-full.txt`.
+
 ## 2026-12-28 — /resultados: barra de agenda del celular igual a la del resto
 
 En el celular, el segundo botón de la barra fija («Solicitar evaluación») se salía de su cuadro y se cortaba. La barra pasa a ser la misma de las demás páginas: un solo botón y «45 minutos · Respuesta inmediata», sin «Sin compromiso». Mismo destino y mismo evento. Título, descripción, encabezados, JSON-LD y texto de la página quedan iguales.

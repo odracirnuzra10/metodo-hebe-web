@@ -207,16 +207,16 @@
 
 <header class="page-hero">
   <div class="wrap">
-    <div class="page-eyebrow">Activo linkable · 8 preguntas</div>
+    <div class="page-eyebrow">Cuestionario · 8 preguntas</div>
     <h1>¿Eres candidata a tratamiento no invasivo?</h1>
-    <p class="page-hero-desc">Ocho preguntas de tamizaje. Al final ves el plan <em>publicado</em> en <a href="/planes">/planes</a> que mejor calza con tu objetivo — no un diagnóstico, no un pronóstico en centímetros. El ingreso real es la Evaluación P3: 45 minutos · $27.990 en las tres sedes.</p>
+    <p class="page-hero-desc">Ocho preguntas de tamizaje. Al final ves cuál de nuestros <a href="/planes">planes</a> calza mejor con tu objetivo. Es una orientación, no un diagnóstico ni un pronóstico en centímetros. El primer paso es la Evaluación P3: 45 minutos · $27.990 en las tres sedes.</p>
   </div>
 </header>
 
 <main class="quiz-wrap" data-section="quiz_candidata">
   <div class="wrap">
     <aside class="quiz-note" id="actualizacion-septiembre-2026">
-      <p><strong>13 de septiembre de 2026.</strong> Este cuestionario no sustituye una evaluación clínica. No inventamos cm ni reseñas. Si estás embarazada o en lactancia, el tratamiento está contraindicado (el pilar de guatita de delantal pide esperar al menos 3 meses post-lactancia). Radiografía Corporal Chile 2026 no está en esta página: falta data de Ricardo.</p>
+      <p><strong>13 de septiembre de 2026.</strong> Este cuestionario no sustituye una evaluación clínica. Si estás embarazada o en lactancia, el tratamiento está contraindicado (pedimos esperar al menos 3 meses post-lactancia).</p>
     </aside>
 
     <div class="err" id="quizError" role="alert" tabindex="-1"></div>
@@ -290,7 +290,7 @@
       <div class="quiz-actions">
         <button type="submit" class="btn-primary" id="btnSubmit">Ver orientación</button>
       </div>
-      <p class="quiz-note">El botón no es WhatsApp y no dispara <code>whatsapp_click</code>. Si contratas un plan, los $27.990 de la P3 se descuentan; no se devuelven si no contratas.</p>
+      <p class="quiz-note">Si contratas un plan, los $27.990 de la P3 se descuentan; no se devuelven si no contratas.</p>
     </form>
 
     <section class="result" id="quizResult" aria-live="polite"></section>
@@ -359,14 +359,14 @@
     informar:'Orientación informativa'
   };
   var COPY={
-    lactancia:'<p>El tratamiento no invasivo está <strong>contraindicado</strong> durante el embarazo y la lactancia. En el pilar de guatita de delantal pedimos esperar al menos 3 meses post-lactancia. No hay plan que venderte hoy.</p><p>Cuando corresponda, la puerta de entrada sigue siendo la <a href="/evaluacion?origen=eres_candidata&bloque=resultado">Evaluación P3</a> (45 min · $27.990).</p>',
+    lactancia:'<p>El tratamiento no invasivo está <strong>contraindicado</strong> durante el embarazo y la lactancia. Pedimos esperar al menos 3 meses post-lactancia.</p><p>Cuando corresponda, la puerta de entrada sigue siendo la <a href="/evaluacion?origen=eres_candidata&bloque=resultado">Evaluación P3</a> (45 min · $27.990).</p>',
     cirugia:'<p>Si buscas abdominoplastia, la Ley 21.438 <strong>no</strong> es un paquete de cirugía: BCN la publica como Día de la Inclusión Social. GES/AUGE son 90 problemas; el pannus estético no es uno de ellos. La vía pública documentada, cuando hay indicación, es el <a href="/bono-pad-guatita-de-delantal">Bono PAD FONASA 2505950</a>.</p><p>La vía no invasiva de Método Hebe es otra: se discute en la P3. No es “equivalente AUGE”.</p>',
     herida:'<p>Con cirugía reciente o herida abierta no corresponde empezar un plan desde este cuestionario. La Evaluación P3 (45 min · $27.990) es el único ingreso. El valor se descuenta si contratas un plan; no se devuelve si no contratas.</p>',
-    flacidez:'<p>Para flacidez o pannus, el plan <em>publicado hoy</em> en <a href="/planes">/planes</a> es <strong>Zero Flacidez: 20 sesiones en 5 meses · $1.977.990</strong>. Cuántas sesiones te corresponden lo define la P3, no este párrafo. No publicamos centímetros desde este cuestionario.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
-    rollito:'<p>Para grasa localizada, el plan publicado es <strong>Zero Rollito: 12 sesiones en 3 meses · $1.799.990</strong>. Detalle en <a href="/planes">/planes</a>. No es un plan de “guatita de delantal” si el cuadro es flacidez: eso se aclara en cabina.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
-    celulitis:'<p>Para celulitis, el plan publicado es <strong>Zero Celulitis: 20 sesiones en 5 meses · $1.977.990</strong>. La guía clínica está en <a href="/como-quitar-la-celulitis-de-las-piernas-y-gluteos-rapido">cómo quitar la celulitis</a>.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
-    trifasico:'<p>Si se cruzan objetivos o zonas, el plan publicado es el <strong>Plan Trifásico: 24 sesiones en 6 meses · $1.977.990</strong>. No uses la cifra del ticker de home. El plan final lo cierra la P3.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
-    informar:'<p>Puedes leer los planes en <a href="/planes">/planes</a> y el pilar de <a href="/que-es-la-guatita-de-delantal-y-como-puedes-solucionarlo">guatita de delantal</a> sin agendar. Si más adelante quieres un diagnóstico, la P3 es 45 min · $27.990 en Vitacura, Concón o Los Ángeles.</p>'
+    flacidez:'<p>Para flacidez o pannus, el <a href="/planes">plan</a> es <strong>Zero Flacidez: 20 sesiones en 5 meses · $1.977.990</strong>. Cuántas sesiones te corresponden lo define la P3.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
+    rollito:'<p>Para grasa localizada, el plan es <strong>Zero Rollito: 12 sesiones en 3 meses · $1.799.990</strong>. Revisa el detalle en <a href="/planes">planes y precios</a>. No es un plan de “guatita de delantal” si el cuadro es flacidez: eso se aclara en la evaluación.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
+    celulitis:'<p>Para celulitis, el plan es <strong>Zero Celulitis: 20 sesiones en 5 meses · $1.977.990</strong>. La guía clínica está en <a href="/como-quitar-la-celulitis-de-las-piernas-y-gluteos-rapido">cómo quitar la celulitis</a>.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
+    trifasico:'<p>Si se cruzan objetivos o zonas, el plan es el <strong>Plan Trifásico: 24 sesiones en 6 meses · $1.977.990</strong>. El plan final lo cierra la P3.<span class="aviso-politicas" data-politicas role="note"><strong>Este servicio no admite derecho a retracto ni devolución de dinero.</strong> Plazo para iniciar: hasta 4 meses desde la compra. Plazo para terminar: 4 meses desde el inicio del plan. <a href="/politicas-comerciales">Ver Políticas Comerciales</a></span></p>',
+    informar:'<p>Puedes leer los <a href="/planes">planes y precios</a> y la guía de <a href="/que-es-la-guatita-de-delantal-y-como-puedes-solucionarlo">guatita de delantal</a> sin agendar. Si más adelante quieres un diagnóstico, la P3 es 45 min · $27.990 en Vitacura, Concón o Los Ángeles.</p>'
   };
 
   function val(name){
