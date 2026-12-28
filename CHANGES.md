@@ -10,6 +10,7 @@ El logo del menú y del pie pasa del celeste al jade de la marca (`#14B5A7`) en 
 - Sale de 21 páginas la frase «No publicamos un promedio de cm de este trimestre…», que era una nota interna.
 
 Títulos, descripciones, canonical, encabezados, JSON-LD, enlaces y medición quedan iguales.
+
 ## 2026-12-28 — /evaluacion: sin el 1 de enero y sin cupos al azar
 
 - El calendario de `/evaluacion` y el de los artículos (`/js/agenda-widget.js`) ya no ofrecen el 1 de enero: pasan al día hábil siguiente y siguen mostrando 5 días. Lista `FERIADOS` en los dos archivos.
