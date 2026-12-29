@@ -1,3 +1,7 @@
+## 2026-12-29 — /planes: qué incluye el programa
+
+Sección nueva «Todo esto incluye tu programa», después del selector y antes de los precios: medición, equipos, asesoría nutricional y seguimiento, con foto de la clínica y botón a /evaluacion. Textos aprobados por Ricardo. Sin cambios en título, descripción, precios ni JSON-LD.
+
 ## Portada: testimonio de Angélica con foto
 
 «Lo que dicen nuestras pacientes» parte con Angélica Gallardo: foto y frase debajo. Los tres testimonios que ya estaban quedan más chicos, con el mismo texto. Sin cambios en título, descripción ni JSON-LD.
