@@ -1,3 +1,7 @@
+## Portada: testimonio de Angélica con foto
+
+«Lo que dicen nuestras pacientes» parte con Angélica Gallardo: foto y frase debajo. Los tres testimonios que ya estaban quedan más chicos, con el mismo texto. Sin cambios en título, descripción ni JSON-LD.
+
 ## 2026-12-28 — Dos apuntes internos que faltaban
 
 En `/criolipolisis`, el pie de la foto de sala decía «ya publicada; no es un caso con centímetros»; en el testimonio de Renata, «sin cifras nuevas». Quedan en palabras para la paciente. Sin cambios en título, descripción, encabezados, enlaces ni JSON-LD.
