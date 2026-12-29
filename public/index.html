@@ -470,21 +470,17 @@ h1 br,h2 br{line-height:inherit}
 
 /* testimonios */
 .testi .sec-title{font-size:clamp(34px,3.05vw,44px)}
-.testi .sec-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:0 30px}
-.testi .eyebrow{grid-column:1/3}
-.testi .sec-desc{font-size:17px;margin:14px 0 0}
-.reviews-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px 32px}
-.review-text{font-weight:300;letter-spacing:-.02em;font-size:26px;line-height:1.24;margin-bottom:14px}
-.review-c{border-top:1px solid var(--linea);padding-top:22px;display:grid;grid-template-columns:150px 1fr;gap:0 22px}
-.review-avatar{grid-row:1/3;grid-column:1}
-.review-avatar img{width:150px;height:auto;aspect-ratio:150/126;object-fit:cover;object-position:50% 40%}
-.review-text,.review-nom{grid-column:2}
+.testi .sec-desc{font-size:17px;margin:14px 0 28px}
+.testi-pri{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:0 60px;margin-bottom:64px}
+.testi-foto img{display:block;width:100%;max-width:560px;height:auto;aspect-ratio:671/610;object-fit:cover;object-position:50% 0}
+.testi-frase{font-weight:300;letter-spacing:-.03em;font-size:clamp(38px,4.6vw,66px);line-height:1.08;margin:26px 0 18px}
+.testi-nota{font-size:14.5px;color:var(--suave);margin-top:6px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.review-c{border-top:1px solid var(--linea);padding-top:22px;display:flex;flex-direction:column}
+.review-text{font-weight:300;letter-spacing:-.02em;font-size:23px;line-height:1.28;margin-bottom:18px;order:1}
+.review-avatar img{width:150px;height:126px;object-fit:cover;object-position:50% 40%;margin-bottom:14px}
+.review-nom{order:2}
 .review-name{font-weight:600}
-.review-c:first-child{grid-column:1/3;border:0;padding:0;grid-template-columns:1fr 262px;gap:0 60px}
-.review-c:first-child .review-text{grid-column:1;grid-row:1/3;font-size:clamp(28px,4.55vw,66px);line-height:1.08;letter-spacing:-.025em}
-.review-c:first-child .review-avatar{grid-column:2;grid-row:1}
-.review-c:first-child .review-avatar img{width:262px}
-.review-c:first-child .review-nom{grid-column:2;grid-row:2;padding:12px 0 0 8px}
 
 /* visita */
 #paloma-avila{background:var(--palido);padding:64px 0}
@@ -629,15 +625,12 @@ h1 br,h2 br{line-height:inherit}
   .plan-c .price small{margin:0;font-size:16px}
   .evid-grid{grid-template-columns:1fr;gap:28px}
   .evid-meta-r{font-size:29px;margin:8px 0 4px}
-  .testi .sec-head{display:block}
   .testi .sec-title{font-size:42px}
   .testi .sec-desc{font-size:16px}
-  .reviews-grid{grid-template-columns:1fr;gap:36px}
-  .review-c:first-child{grid-column:auto}
-  .review-c,.review-c:first-child{display:block;border-top:1px solid var(--linea);padding-top:20px}
-  .review-text,.review-c:first-child .review-text{font-size:25px;line-height:1.24;letter-spacing:-.02em}
-  .review-avatar img,.review-c:first-child .review-avatar img{width:150px;margin:0 0 8px}
-  .review-c:first-child .review-nom{padding:0}
+  .testi-pri{display:block;margin-bottom:44px}
+  .testi-pri .btn-primary{display:none}
+  .testi-frase{font-size:39px;margin:20px 0 14px}
+  .reviews-grid{grid-template-columns:1fr;gap:32px}
   #paloma-avila{padding:0 0 52px}
   .pal-grid{display:block}
   .pal-video{width:calc(100% + 2*var(--m));max-width:none;margin:0 calc(-1*var(--m)) 32px;aspect-ratio:auto;height:min(150vw,78vh)}
@@ -1040,10 +1033,20 @@ h1 br,h2 br{line-height:inherit}
 <!-- ═══ REVIEWS ═══ -->
 <section class="section testi" id="testimonios">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">Testimonios</div>
-      <h2 class="sec-title">Lo que dicen nuestras <em>pacientes</em></h2>
-      <p class="sec-desc">Más de 30.000 pacientes · 5/5 estrellas en Google.</p>
+    <div class="testi-pri">
+      <div class="sec-head">
+        <div class="eyebrow">Testimonios</div>
+        <h2 class="sec-title">Lo que dicen nuestras <em>pacientes</em></h2>
+        <p class="sec-desc">Más de 30.000 pacientes · 5/5 estrellas en Google.</p>
+        <a href="/evaluacion" class="btn-primary" onclick="hebeTrack('evaluacion_click',{location:'testimonios'})">Agenda tu evaluación</a>
+      </div>
+      <article class="testi-ang">
+        <picture class="testi-foto"><source type="image/webp" srcset="/img/angelica-testimonio-abierta.webp"><img src="/img/angelica-testimonio-abierta.jpg" alt="Angélica Gallardo, paciente de Método Hebe" width="671" height="610" loading="lazy" decoding="async"></picture>
+        <p class="testi-frase">“…mejoré mi salud y&nbsp;mi&nbsp;silueta.”</p>
+        <div class="review-name">Angélica Gallardo</div>
+        <div class="review-sede">52 años, Pudahuel</div>
+        <p class="testi-nota">Es su experiencia personal. Los resultados varían según cada persona.</p>
+      </article>
     </div>
     <div class="reviews-grid">
       <article class="review-c">
