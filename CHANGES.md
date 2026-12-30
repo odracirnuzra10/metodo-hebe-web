@@ -1,3 +1,7 @@
+## 2026-12-30 — /financiamiento: qué incluye el programa, sin descuentos
+
+Salen el bloque «Descuentos» (20% a 30%) y el del regalo, que mostraba un texto sin completar. En su lugar va «Qué incluye tu programa»: medición, equipos, coaching nutricional y seguimiento. Cuotas, botones y medición quedan iguales. Sigue fuera del índice y del sitemap. Aprobado por Ricardo.
+
 ## 2026-12-29 — /planes: qué incluye el programa
 
 Sección nueva «Todo esto incluye tu programa», después del selector y antes de los precios: medición, equipos, asesoría nutricional y seguimiento, con foto de la clínica y botón a /evaluacion. Textos aprobados por Ricardo. Sin cambios en título, descripción, precios ni JSON-LD.
