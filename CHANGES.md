@@ -1,3 +1,7 @@
+## 2026-12-30 — Zero Rollito: 10 sesiones y $1.699.990
+
+La web decía 12 sesiones y $1.799.990; la ficha del plan y el cotizador dicen 10 y $1.699.990. Corregido en todas las páginas que lo nombran, en el JSON-LD y en `llms-full.txt`. El valor por sesión pasa a $169.999. La duración publicada sigue en 3 meses. No cambia el caso de Rebeca en la portada, que cuenta lo que ella hizo. Aprobado por Ricardo.
+
 ## 2026-12-30 — /planes: el valor antes del precio
 
 Cada plan parte con su caso real (la misma foto, recortada sin marco), dice para qué sirve y qué hace cada equipo en simple. Sesiones y precio quedan al final, con los mismos montos. El aviso de políticas va una sola vez, en «Antes de contratar», bajo los planes; `politicas_comerciales.py` ya no lo repite en esta página. Los testimonios suben antes de los planes, sin el de Rebeca Navarro. Aprobado por Ricardo.

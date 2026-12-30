@@ -45,7 +45,7 @@ Resultado: cambios corporales **permanentes, sin cirugía y sin rebote**.
 - **3 sedes** activas: Vitacura, Concón, Los Ángeles
 - **10 equipos coreanos en sala** (9 principales + Laser Trimax y más)
 - **3 fases** clínicas obligatorias
-- **12 a 24 sesiones** según plan
+- **10 a 24 sesiones** según plan
 - **0 cirugía · 0 anestesia · 0 recuperación**
 
 ---
@@ -178,8 +178,8 @@ Todas las máquinas son importadas directo de fábrica desde Corea del Sur, sin 
 - **URL**: https://metodohebe.cl/planes/#flacidez
 
 ### Plan Zero Rollito (grasa localizada)
-- **Precio**: $1.799.990 CLP
-- **Sesiones**: 12
+- **Precio**: $1.699.990 CLP
+- **Sesiones**: 10
 - **Duración**: 3 meses
 - **Equipos**: iZED (ultrasonido focalizado) + Skin Wave Max (HIFU) + Crio CK + Adipolite
 - **Incluye**: Coaching nutricional, Reto Hebe 21 días, BIA quincenal
@@ -393,12 +393,12 @@ Protocolo clínico de 3 fases — diagnóstico metabólico con bioimpedancia, co
 ### ¿Cuánto cuestan los planes?
 - Zero Celulitis: $1.977.990 CLP (20 sesiones, 5 meses)
 - Zero Flacidez: $1.977.990 CLP (20 sesiones, 5 meses)
-- Zero Rollito: $1.799.990 CLP (12 sesiones, 3 meses)
+- Zero Rollito: $1.699.990 CLP (10 sesiones, 3 meses)
 - Trifásico: $1.977.990 CLP (24 sesiones, 6 meses)
 Todos incluyen coaching nutricional + Reto Hebe 21 días + BIA quincenal.
 
 ### ¿Cuándo se ven los resultados?
-Desde la primera sesión. El plan completo varía entre 12 y 24 sesiones según condición. Se mide progreso real con BIA quincenal, no solo percepción visual.
+Desde la primera sesión. El plan completo varía entre 10 y 24 sesiones según condición. Se mide progreso real con BIA quincenal, no solo percepción visual.
 
 ### ¿Qué incluye la evaluación inicial?
 45 minutos. Bioimpedancia, perfil corporal y recomendación de plan. **Valor $27.990 CLP** (no reembolsable; si contratas un plan, se descuenta). Sin compromiso de tratamiento.
@@ -459,7 +459,7 @@ Cada respuesta sale de la página indicada.
 
 ### https://www.metodohebe.cl/lipoescultura-sin-cirugia
 - **¿La lipoescultura sin cirugía reemplaza a la liposucción?** No siempre. Es la opción proporcional en grasa localizada moderada con piel que aún responde. Si hay volúmenes muy altos o exceso cutáneo marcado, la cirugía sigue siendo la indicación correcta.
-- **¿Cuánto cuesta la lipoescultura sin cirugía en Chile?** Según la comparativa de esta guía, un protocolo completo se mueve entre $800.000 y $2.500.000. En Método Hebe, el Plan Zero Rollito para grasa localizada incluye 12 sesiones por $1.799.990, con la evaluación P3 previa incluida.
+- **¿Cuánto cuesta la lipoescultura sin cirugía en Chile?** Según la comparativa de esta guía, un protocolo completo se mueve entre $800.000 y $2.500.000. En Método Hebe, el Plan Zero Rollito para grasa localizada incluye 10 sesiones por $1.699.990, con la evaluación P3 previa incluida.
 - **¿Qué aparatología utilizan en la lipoescultura sin cirugía?** Además de criolipólisis, radiofrecuencia fraccionada, HIEMS y Corpo Hera, el protocolo incluye según el caso Dodo Wave (tecnología Endospheres, con rodillos e infrarrojo), iZED (ultrasonido focalizado de 60 joules) y Skin Wave Max (HIFU).
 - **¿Pueden atenderme si tengo un IMC alto?** Depende de tus expectativas. Hay pacientes con IMC de 38 a 42, pero siempre se trabaja primero el perfil metabólico y después se define el protocolo en la Evaluación P3. El peso y el IMC no son el mejor indicador: lo más útil es analizar la composición corporal.
 - **¿Funciona igual a cualquier edad?** No. La edad y la calidad de la piel influyen: en personas mayores la respuesta es menor, y hay pacientes de 80 años que ven poco o nada de resultados. Se evalúa en la Evaluación P3 antes de indicar un plan.
