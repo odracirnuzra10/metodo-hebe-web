@@ -45,6 +45,9 @@ CSS = """<style id="politicas-css">
 .aviso-politicas a{color:#7A4E00;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 </style>"""
 
+# Páginas con UN solo aviso, puesto a mano en «Antes de contratar» (pedido de Ricardo, 2026-12-30).
+UN_AVISO = {"planes/index.html", "planes.html"}
+
 ROOT = Path(__file__).resolve().parent.parent
 BRANDS = {
     "hebe": {
@@ -326,7 +329,10 @@ def main() -> int:
             continue
         t0 = p.read_text(encoding="utf-8")
         t = enlazar(t0)
-        if rel not in CFG["excluir"]:
+        if rel in UN_AVISO:
+            if "data-politicas" not in t:
+                raise SystemExit(f"{rel}: falta el aviso de «Antes de contratar»")
+        elif rel not in CFG["excluir"]:
             t = avisos(t)
         t = estilos(t)
         if "data-politicas" in t:

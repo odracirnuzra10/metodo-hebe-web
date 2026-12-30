@@ -1,3 +1,7 @@
+## 2026-12-30 — /planes: el valor antes del precio
+
+Cada plan parte con su caso real (la misma foto, recortada sin marco), dice para qué sirve y qué hace cada equipo en simple. Sesiones y precio quedan al final, con los mismos montos. El aviso de políticas va una sola vez, en «Antes de contratar», bajo los planes; `politicas_comerciales.py` ya no lo repite en esta página. Los testimonios suben antes de los planes, sin el de Rebeca Navarro. Aprobado por Ricardo.
+
 ## 2026-12-30 — /financiamiento: qué incluye el programa, sin descuentos
 
 Salen el bloque «Descuentos» (20% a 30%) y el del regalo, que mostraba un texto sin completar. En su lugar va «Qué incluye tu programa»: medición, equipos, coaching nutricional y seguimiento. Cuotas, botones y medición quedan iguales. Sigue fuera del índice y del sitemap. Aprobado por Ricardo.
