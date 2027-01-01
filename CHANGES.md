@@ -1,3 +1,11 @@
+## 2027-01-01 — Sale la mención de IVA de los precios
+
+Pedido de Ricardo. Se quita «IVA incluido» de /planes, ocho páginas por sede y tres artículos del blog, también en el JSON-LD. Los precios no cambian.
+
+## 2027-01-01 — /por-que-hebe: página informativa para quien llega por el chat
+
+Qué hace distinto al método, tecnologías, casos, qué preguntar antes de comparar precios y, al final, desde qué valor parte. Fuera del índice y del sitemap. En /planes, el punto del contrato de exclusividad pasa a «Equipos elegidos por nosotros».
+
 ## 2027-01-01 — /planes: exclusividad y profesionales capacitados
 
 Dos puntos nuevos en «Todo esto incluye tu programa»: el iZED, importado directamente con contrato de exclusividad, y los profesionales capacitados. Publicado por indicación de Ricardo. Sin cambios en título, descripción, precios ni JSON-LD.
