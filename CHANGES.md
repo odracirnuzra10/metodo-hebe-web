@@ -1,3 +1,7 @@
+## 2027-01-01 — /planes: exclusividad y profesionales capacitados
+
+Dos puntos nuevos en «Todo esto incluye tu programa»: el iZED, importado directamente con contrato de exclusividad, y los profesionales capacitados. Publicado por indicación de Ricardo. Sin cambios en título, descripción, precios ni JSON-LD.
+
 ## 2026-12-30 — Zero Rollito: 10 sesiones y $1.699.990
 
 La web decía 12 sesiones y $1.799.990; la ficha del plan y el cotizador dicen 10 y $1.699.990. Corregido en todas las páginas que lo nombran, en el JSON-LD y en `llms-full.txt`. El valor por sesión pasa a $169.999. La duración publicada sigue en 3 meses. No cambia el caso de Rebeca en la portada, que cuenta lo que ella hizo. Aprobado por Ricardo.
