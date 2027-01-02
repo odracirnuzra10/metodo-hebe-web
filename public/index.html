@@ -412,6 +412,19 @@ h1 br,h2 br{line-height:inherit}
 .fase-c h3{font-size:clamp(29px,2.4vw,34px);margin:6px 0 10px}
 .fase-c p{font-size:16px;max-width:420px}
 
+/* video de la evaluación */
+.vid-eval{padding-top:0}
+.vid-eval .wrap{display:grid;grid-template-columns:1fr minmax(0,400px);gap:0 60px;align-items:center}
+.vid-eval .sec-title{max-width:9em}
+.vid-eval .m{position:relative;aspect-ratio:9/16;background:var(--palido);overflow:hidden}
+.vid-eval video{display:block;width:100%;height:100%;object-fit:cover}
+.vid-eval button{position:absolute;left:6.5%;bottom:3.2%;display:flex;align-items:center;gap:12px;min-height:52px;border:0;background:none;color:var(--tinta);font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.vid-eval button[hidden]{display:none}
+.vid-eval button::before{content:"";position:absolute;inset:-900px -900px -60px -60px}
+.vid-eval i{position:relative;width:52px;height:52px;border-radius:50%;background:var(--boton);transition:background .2s}
+.vid-eval button:hover i{background:var(--jade-t)}
+.vid-eval i::after{content:"";position:absolute;left:21px;top:17px;border:solid transparent;border-width:9px 0 9px 14px;border-left-color:#fff}
+
 /* equipos */
 .tech-tira{background:var(--palido);padding-top:20px;overflow:hidden}
 .tech-tira img{width:min(100%,1440px);height:auto;margin:0 auto}
@@ -606,6 +619,8 @@ h1 br,h2 br{line-height:inherit}
   .fase-img img{height:86vw;max-height:480px;object-position:50% 60%}
   .fase-c:last-child .fase-img img{height:70vw}
   .fase-c .tag{margin-top:14px;font-size:14px}
+  .vid-eval .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
+  .vid-eval .m{width:min(100%,400px)}
   .tech-tira{padding-top:14px}
   .tech-section{padding-top:52px}
   .tech-section .sec-head{display:block}
@@ -865,6 +880,17 @@ h1 br,h2 br{line-height:inherit}
         <p>Equipos coreanos en sala. Sin cirugía, sin recuperación.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ═══ VIDEO DE LA EVALUACIÓN ═══ -->
+<section class="section vid-eval" id="video-evaluacion">
+  <div class="wrap">
+    <div>
+      <h2 class="sec-title">Así es tu <em>evaluación</em></h2>
+      <p class="sec-desc">Primero medimos, después una profesional revisa cada zona. Así sabemos si es grasa, flacidez o celulitis, porque no se tratan igual.</p>
+    </div>
+    <div class="m" id="vidEval"><video controls playsinline preload="none" poster="/img/home/espera-evaluacion.webp" width="720" height="1280" aria-label="Video de 30 segundos sobre la evaluación corporal de Método Hebe"><source src="https://d2ol7oe51mr4n9.cloudfront.net/user_3C5Gb0QyQDvYcfS4myu1JwzWXuK/e203df74-edb3-4610-8e04-5a92b8cbdc8c.mp4" type="video/mp4"></video><button type="button" hidden><i aria-hidden="true"></i>Ver video · 30 segundos</button></div>
   </div>
 </section>
 
@@ -1321,5 +1347,6 @@ faqs.forEach(i=>i.querySelector('.faq-q').addEventListener('click',()=>{
 setTimeout(function(){gtag('event','view_content',{page:'home',method:'time_30s'});if(typeof fbq!=='undefined')fbq('track','ViewContent',{content_name:'Home',content_category:'time_engaged'})},30000);
 
 </script>
+<script>(function(){var c=document.getElementById('vidEval');if(!c)return;var v=c.querySelector('video'),b=c.querySelector('button');v.controls=false;b.hidden=false;b.addEventListener('click',function(){b.hidden=true;v.controls=true;v.play();v.focus();hebeTrack('video_evaluacion',{location:'home'})});v.addEventListener('ended',function(){if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();v.load();v.controls=false;b.hidden=false})})()</script>
 </body>
 </html>
