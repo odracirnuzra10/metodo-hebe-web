@@ -1,3 +1,7 @@
+## 2027-01-02 — Portada: video de la evaluación corporal
+
+Bloque nuevo entre el método y los equipos, con el video de 30 segundos que explica la evaluación. Parte solo cuando la persona lo toca y no se descarga antes. El archivo vive en la biblioteca de Higgsfield; si se borra allá, deja de verse acá. Sin cambios en título, descripción, precios ni JSON-LD.
+
 ## 2027-01-01 — Sale la mención de IVA de los precios
 
 Pedido de Ricardo. Se quita «IVA incluido» de /planes, ocho páginas por sede y tres artículos del blog, también en el JSON-LD. Los precios no cambian.
